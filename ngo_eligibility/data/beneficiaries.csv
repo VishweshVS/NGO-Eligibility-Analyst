@@ -1,0 +1,301 @@
+ID,Applicant Name,Age,Family Income,Family Members,Employment Status,Education Level,Disability Status,Eligibility Status
+1,Kavitha Reddy 4,63,93853,5,Self-Employed,Primary,No,Eligible
+2,Rajesh Patel 87,63,602024,9,Unemployed,Postgraduate,No,Eligible
+3,Arjun Nair 4,21,263349,4,Self-Employed,Postgraduate,Yes,Eligible
+4,Sheeba Antony 26,61,182588,9,Full-Time,Primary,No,Eligible
+5,Mary Paulose 36,67,33924,1,Self-Employed,Undergraduate,No,Eligible
+6,Rekha Nambiar 20,29,33919,6,Unemployed,No Education,No,Eligible
+7,Rajesh Patel 46,70,11967,6,Part-Time,No Education,No,Eligible
+8,George Kurian 16,40,402246,2,Part-Time,Postgraduate,No,Not Eligible
+9,Thomas Chacko 25,61,183816,2,Unemployed,Primary,No,Eligible
+10,Anitha Das 30,22,246250,7,Part-Time,Undergraduate,No,Eligible
+11,Deepak Joshi 48,38,10000,4,Part-Time,No Education,No,Eligible
+12,George Kurian 94,31,700711,3,Full-Time,Undergraduate,No,Not Eligible
+13,Sheeba Antony 29,59,357285,6,Unemployed,Primary,Yes,Eligible
+14,Harish Nair 52,33,47737,2,Self-Employed,Postgraduate,No,Not Eligible
+15,Pooja Gupta 84,47,40135,7,Full-Time,Primary,No,Eligible
+16,Vijay Singh 32,63,40522,9,Part-Time,Postgraduate,No,Eligible
+17,Mary Paulose 52,39,72550,4,Self-Employed,Postgraduate,No,Eligible
+18,Anitha Das 97,19,148785,2,Self-Employed,Primary,No,Eligible
+19,Jose Alias 9,40,113107,7,Full-Time,Postgraduate,No,Not Eligible
+20,Sheeba Antony 2,59,68844,2,Part-Time,Secondary,Yes,Eligible
+21,Sanjay Mishra 56,26,189274,8,Unemployed,Secondary,No,Eligible
+22,Anil Mathew 14,56,30046,5,Self-Employed,Primary,No,Eligible
+23,Deepak Joshi 70,65,69103,9,Unemployed,Postgraduate,No,Eligible
+24,Saritha Thomas 3,23,91255,6,Part-Time,Primary,Yes,Eligible
+25,Nalini Krishnan 73,21,121786,2,Full-Time,No Education,No,Eligible
+26,Vijay Singh 85,46,307587,9,Self-Employed,Secondary,No,Not Eligible
+27,Pooja Gupta 70,64,44547,4,Part-Time,Undergraduate,No,Eligible
+28,Sunil Singh 67,44,144405,2,Self-Employed,Primary,Yes,Eligible
+29,Geeta Sharma 3,53,179500,9,Self-Employed,Postgraduate,No,Eligible
+30,Ravi Kumar 10,61,10000,1,Self-Employed,No Education,Yes,Eligible
+31,Geeta Sharma 10,48,187066,4,Part-Time,Undergraduate,No,Eligible
+32,George Kurian 17,62,37392,8,Self-Employed,Undergraduate,No,Eligible
+33,Arun Verma 13,22,13452,7,Part-Time,Undergraduate,No,Eligible
+34,Radha Iyer 94,19,594737,2,Unemployed,Undergraduate,No,Not Eligible
+35,Rajesh Patel 32,28,674126,4,Full-Time,Primary,No,Not Eligible
+36,Sunita Rao 36,45,330466,4,Unemployed,Undergraduate,Yes,Eligible
+37,Meena Pillai 84,50,72657,1,Unemployed,Primary,No,Eligible
+38,Ramesh Patel 63,46,20555,4,Full-Time,No Education,No,Eligible
+39,Vinod Rao 1,40,230550,5,Full-Time,Secondary,No,Not Eligible
+40,Sheeba Antony 85,61,116018,8,Self-Employed,Primary,No,Eligible
+41,Pooja Gupta 8,53,26030,9,Unemployed,Secondary,Yes,Eligible
+42,Meena Pillai 75,46,136709,9,Self-Employed,No Education,Yes,Eligible
+43,Sunita Rao 9,54,10000,2,Self-Employed,Undergraduate,Yes,Eligible
+44,Thomas Chacko 32,53,480084,1,Unemployed,Undergraduate,No,Not Eligible
+45,Manoj Tiwari 27,58,59891,6,Self-Employed,Secondary,No,Eligible
+46,Vijay Singh 86,57,217251,5,Full-Time,Secondary,Yes,Eligible
+47,Ravi Kumar 59,55,74709,2,Unemployed,Postgraduate,No,Eligible
+48,Anil Mathew 34,24,146822,6,Unemployed,Primary,No,Eligible
+49,Sanjay Mishra 21,44,158244,9,Part-Time,Postgraduate,Yes,Eligible
+50,Sheeba Antony 39,58,40877,2,Self-Employed,Secondary,Yes,Eligible
+51,Rajesh Patel 96,51,698561,3,Part-Time,Secondary,No,Not Eligible
+52,Geeta Sharma 27,59,298449,5,Full-Time,Secondary,Yes,Eligible
+53,Anitha Das 82,43,561018,5,Unemployed,No Education,No,Eligible
+54,Vijay Singh 82,32,450430,3,Full-Time,Postgraduate,No,Not Eligible
+55,Sheeba Antony 2,23,182210,2,Self-Employed,Postgraduate,Yes,Eligible
+56,Sindhu Pillai 75,51,509887,3,Full-Time,Primary,Yes,Not Eligible
+57,Divya Menon 47,66,18531,1,Part-Time,Primary,No,Eligible
+58,Rajesh Patel 46,65,43626,9,Full-Time,Postgraduate,No,Eligible
+59,Nalini Krishnan 21,67,10000,3,Full-Time,No Education,No,Eligible
+60,Geeta Sharma 53,67,78706,4,Part-Time,Primary,Yes,Eligible
+61,Vinod Rao 5,70,98426,8,Self-Employed,Primary,No,Eligible
+62,Prakash Kumar 40,68,63312,4,Self-Employed,No Education,No,Eligible
+63,Anjali Das 43,33,352911,2,Part-Time,Secondary,No,Not Eligible
+64,George Kurian 43,17,88245,2,Part-Time,Primary,No,Eligible
+65,Arjun Nair 14,54,65960,7,Part-Time,Secondary,No,Eligible
+66,Jose Alias 66,23,156481,7,Self-Employed,Secondary,Yes,Eligible
+67,Latha Reddy 1,49,30379,9,Self-Employed,Secondary,No,Eligible
+68,Suresh Menon 86,37,324096,6,Unemployed,Secondary,No,Eligible
+69,Ramesh Patel 42,41,15495,5,Self-Employed,Primary,No,Eligible
+70,Vinod Rao 87,63,800000,3,Part-Time,Undergraduate,Yes,Eligible
+71,Divya Menon 37,29,295896,7,Part-Time,Undergraduate,No,Eligible
+72,Sunil Singh 87,29,44307,9,Full-Time,Primary,Yes,Eligible
+73,Sanjay Mishra 66,58,10000,6,Unemployed,Primary,No,Eligible
+74,Kiran Bose 26,25,337979,1,Unemployed,Primary,No,Eligible
+75,Anu Baby 99,20,245419,8,Full-Time,Postgraduate,No,Not Eligible
+76,Vinod Rao 64,41,261132,4,Self-Employed,No Education,Yes,Eligible
+77,Latha Reddy 29,27,295042,9,Full-Time,No Education,No,Eligible
+78,Kavitha Reddy 59,24,15385,8,Part-Time,Undergraduate,No,Eligible
+79,Sheeba Antony 58,26,88778,8,Full-Time,Secondary,No,Eligible
+80,Rekha Nambiar 99,65,24630,9,Full-Time,Primary,No,Eligible
+81,Sunil Singh 10,61,397705,5,Self-Employed,Secondary,No,Not Eligible
+82,Harish Nair 70,21,195260,3,Self-Employed,Primary,No,Eligible
+83,Lakshmi Iyer 91,29,80363,2,Full-Time,Undergraduate,No,Not Eligible
+84,George Kurian 60,42,13133,1,Self-Employed,Undergraduate,No,Not Eligible
+85,Mary Paulose 90,17,74497,7,Full-Time,No Education,No,Eligible
+86,Divya Menon 97,40,78662,7,Self-Employed,Undergraduate,No,Eligible
+87,Rekha Nambiar 56,47,261575,1,Full-Time,Secondary,No,Not Eligible
+88,Deepak Joshi 60,24,202977,9,Unemployed,Undergraduate,Yes,Eligible
+89,Anitha Das 83,43,436450,3,Full-Time,Primary,Yes,Not Eligible
+90,Manoj Tiwari 49,36,127813,4,Full-Time,Secondary,No,Not Eligible
+91,Vinod Rao 36,64,25474,7,Part-Time,No Education,No,Eligible
+92,Priya Sharma 96,50,249825,1,Part-Time,Primary,Yes,Eligible
+93,Arjun Nair 97,17,286078,4,Self-Employed,No Education,No,Eligible
+94,Nalini Krishnan 17,46,164777,2,Self-Employed,Undergraduate,No,Not Eligible
+95,Sindhu Pillai 22,54,294777,2,Self-Employed,Secondary,Yes,Eligible
+96,Mary Paulose 4,35,136162,7,Full-Time,Primary,Yes,Eligible
+97,Mary Paulose 89,69,147935,4,Unemployed,Secondary,Yes,Eligible
+98,Thomas Chacko 6,38,111562,9,Full-Time,Secondary,Yes,Eligible
+99,Anil Mathew 83,37,10000,1,Full-Time,Undergraduate,Yes,Eligible
+100,Latha Reddy 47,56,22833,8,Self-Employed,Undergraduate,No,Eligible
+101,Bindu Varghese 84,33,10000,9,Full-Time,Undergraduate,No,Eligible
+102,Mary Paulose 35,36,202345,4,Unemployed,Secondary,No,Eligible
+103,Nalini Krishnan 97,45,75479,7,Part-Time,No Education,No,Eligible
+104,Harish Nair 24,47,142087,4,Part-Time,Secondary,No,Eligible
+105,Rekha Nambiar 77,60,476253,5,Unemployed,Postgraduate,No,Not Eligible
+106,Anitha Das 31,62,57347,7,Full-Time,Postgraduate,No,Eligible
+107,Biju Joseph 83,61,105656,8,Full-Time,No Education,Yes,Eligible
+108,Sanjay Mishra 29,41,281749,4,Part-Time,Postgraduate,No,Not Eligible
+109,Biju Joseph 71,49,51961,6,Full-Time,Postgraduate,No,Eligible
+110,Prakash Kumar 90,45,16020,5,Part-Time,Secondary,No,Eligible
+111,Kavitha Reddy 93,28,68428,6,Unemployed,Postgraduate,No,Eligible
+112,Arun Verma 28,63,35161,8,Part-Time,Postgraduate,No,Eligible
+113,Rajesh Patel 25,34,530990,4,Part-Time,Primary,No,Eligible
+114,Ravi Kumar 91,50,330177,3,Part-Time,No Education,Yes,Eligible
+115,Sheeba Antony 38,60,200698,3,Full-Time,No Education,Yes,Eligible
+116,Thomas Chacko 37,46,410303,8,Full-Time,Secondary,No,Not Eligible
+117,Meena Pillai 33,46,325593,2,Unemployed,Undergraduate,No,Not Eligible
+118,Suresh Menon 74,56,41299,1,Self-Employed,Primary,No,Eligible
+119,Anitha Das 32,23,446162,9,Full-Time,Postgraduate,No,Not Eligible
+120,Bindu Varghese 49,44,155019,8,Part-Time,Postgraduate,No,Eligible
+121,Divya Menon 73,55,329469,1,Unemployed,Primary,No,Eligible
+122,Manoj Tiwari 85,21,452848,3,Self-Employed,Primary,Yes,Eligible
+123,Deepak Joshi 1,42,76546,8,Full-Time,Secondary,Yes,Eligible
+124,Kiran Bose 37,61,23318,5,Full-Time,No Education,No,Eligible
+125,Manoj Tiwari 81,53,51737,4,Full-Time,No Education,No,Eligible
+126,Lakshmi Iyer 35,68,111411,3,Unemployed,No Education,No,Eligible
+127,Divya Menon 77,63,340765,5,Full-Time,No Education,No,Eligible
+128,Divya Menon 90,41,394268,5,Full-Time,Undergraduate,Yes,Not Eligible
+129,Jose Alias 6,43,10000,6,Part-Time,No Education,Yes,Eligible
+130,Kiran Bose 87,69,142975,1,Part-Time,Postgraduate,Yes,Eligible
+131,Sunita Rao 61,49,108054,8,Part-Time,Primary,No,Eligible
+132,Saritha Thomas 12,46,50233,6,Full-Time,Secondary,No,Eligible
+133,Rajesh Patel 21,37,25536,7,Full-Time,Secondary,No,Eligible
+134,Sheeba Antony 5,45,82381,2,Part-Time,Secondary,No,Eligible
+135,Kavitha Reddy 99,41,572624,9,Unemployed,Postgraduate,No,Eligible
+136,Ramesh Patel 7,28,78076,9,Part-Time,Postgraduate,No,Eligible
+137,Sunil Singh 98,19,146290,4,Part-Time,Postgraduate,No,Eligible
+138,Sanjay Mishra 57,60,242817,8,Unemployed,No Education,No,Eligible
+139,Deepak Joshi 40,51,90394,1,Full-Time,No Education,No,Eligible
+140,Kavitha Reddy 60,23,713559,3,Full-Time,Secondary,No,Not Eligible
+141,Ramesh Patel 62,46,656401,4,Full-Time,Postgraduate,No,Not Eligible
+142,Vinod Rao 25,54,58012,9,Self-Employed,No Education,No,Eligible
+143,Ramesh Patel 44,66,137531,9,Part-Time,No Education,No,Eligible
+144,Divya Menon 76,53,71586,8,Self-Employed,Undergraduate,No,Eligible
+145,Prakash Kumar 43,51,67049,9,Full-Time,Undergraduate,No,Eligible
+146,Arun Verma 90,31,10000,7,Self-Employed,Undergraduate,Yes,Eligible
+147,Harish Nair 96,46,188098,7,Full-Time,Primary,No,Eligible
+148,Arjun Nair 17,48,139703,6,Unemployed,Undergraduate,Yes,Eligible
+149,Bindu Varghese 59,16,10570,3,Full-Time,Primary,Yes,Eligible
+150,Biju Joseph 34,37,65325,7,Unemployed,Secondary,No,Eligible
+151,Harish Nair 81,61,477772,8,Unemployed,Postgraduate,Yes,Eligible
+152,Nalini Krishnan 81,59,54772,5,Self-Employed,No Education,No,Eligible
+153,Rajesh Patel 98,56,31306,2,Full-Time,Primary,No,Eligible
+154,Priya Sharma 6,36,134454,1,Part-Time,Secondary,No,Eligible
+155,Latha Reddy 19,31,800000,9,Full-Time,Postgraduate,No,Not Eligible
+156,Deepak Joshi 23,21,55428,7,Self-Employed,Undergraduate,No,Eligible
+157,Kiran Bose 60,56,223031,5,Full-Time,Secondary,Yes,Eligible
+158,Radha Iyer 37,59,286777,9,Self-Employed,No Education,No,Eligible
+159,Prakash Kumar 76,35,54266,7,Part-Time,Undergraduate,No,Eligible
+160,Arun Verma 50,70,260549,8,Unemployed,Primary,No,Eligible
+161,Thomas Chacko 46,52,91704,5,Part-Time,No Education,No,Eligible
+162,Rekha Nambiar 2,52,200100,1,Full-Time,Secondary,No,Not Eligible
+163,Jose Alias 46,30,200767,4,Part-Time,Primary,Yes,Eligible
+164,Arjun Nair 40,66,153477,8,Unemployed,Postgraduate,No,Eligible
+165,Vijay Singh 12,34,18925,6,Full-Time,Primary,No,Eligible
+166,Vijay Singh 70,39,360728,9,Part-Time,Primary,No,Eligible
+167,Biju Joseph 38,63,77362,6,Unemployed,Undergraduate,Yes,Eligible
+168,Lakshmi Iyer 97,30,41286,7,Part-Time,No Education,No,Eligible
+169,Ravi Kumar 34,50,10000,2,Full-Time,Secondary,No,Not Eligible
+170,Mary Paulose 49,68,178755,6,Unemployed,Primary,No,Eligible
+171,Priya Sharma 80,51,226370,6,Self-Employed,No Education,No,Eligible
+172,Divya Menon 84,42,10000,2,Self-Employed,No Education,Yes,Eligible
+173,Divya Menon 64,23,143526,2,Self-Employed,Postgraduate,No,Not Eligible
+174,Vinod Rao 59,39,51364,9,Full-Time,Postgraduate,No,Eligible
+175,Ramesh Patel 84,22,207224,8,Full-Time,Secondary,Yes,Eligible
+176,Sindhu Pillai 28,44,38320,8,Self-Employed,Secondary,Yes,Eligible
+177,Sindhu Pillai 70,57,234842,6,Unemployed,Undergraduate,No,Eligible
+178,Arun Verma 16,70,97791,8,Unemployed,Primary,Yes,Eligible
+179,Meena Pillai 43,31,552068,3,Self-Employed,No Education,No,Not Eligible
+180,Mary Paulose 28,68,29588,4,Part-Time,Primary,Yes,Eligible
+181,Rekha Nambiar 19,24,83426,9,Part-Time,Primary,Yes,Eligible
+182,Priya Sharma 17,16,24088,6,Self-Employed,Postgraduate,No,Eligible
+183,Priya Sharma 23,32,517238,1,Self-Employed,Undergraduate,Yes,Not Eligible
+184,Suresh Menon 61,44,419666,6,Unemployed,Undergraduate,No,Eligible
+185,Anu Baby 6,62,59665,9,Part-Time,Undergraduate,Yes,Eligible
+186,Meena Pillai 62,70,215752,7,Full-Time,No Education,No,Eligible
+187,Sunil Singh 10,21,339896,6,Self-Employed,No Education,No,Eligible
+188,Rekha Nambiar 80,56,162026,9,Part-Time,Undergraduate,No,Eligible
+189,Radha Iyer 65,54,150855,7,Unemployed,No Education,No,Eligible
+190,Latha Reddy 58,30,55375,7,Part-Time,Undergraduate,No,Eligible
+191,Ramesh Patel 94,22,19545,6,Full-Time,Secondary,No,Eligible
+192,Sindhu Pillai 20,59,455024,8,Unemployed,No Education,Yes,Eligible
+193,Anitha Das 56,22,461354,6,Self-Employed,Postgraduate,Yes,Eligible
+194,Mary Paulose 72,51,200533,6,Unemployed,Undergraduate,No,Eligible
+195,Latha Reddy 93,19,82809,5,Part-Time,Secondary,Yes,Eligible
+196,Thomas Chacko 65,29,85913,3,Full-Time,Primary,Yes,Eligible
+197,Prakash Kumar 72,39,258893,2,Part-Time,Postgraduate,No,Not Eligible
+198,Latha Reddy 72,65,454819,9,Unemployed,Postgraduate,No,Eligible
+199,Priya Sharma 24,33,436226,5,Part-Time,Secondary,Yes,Eligible
+200,Sunita Rao 19,52,302712,7,Unemployed,Primary,Yes,Eligible
+201,Anitha Das 96,49,205462,4,Full-Time,Undergraduate,No,Not Eligible
+202,Geeta Sharma 21,39,17578,5,Part-Time,Postgraduate,Yes,Eligible
+203,Meena Pillai 20,26,35258,1,Unemployed,Secondary,No,Eligible
+204,Latha Reddy 63,54,457646,8,Full-Time,Secondary,No,Not Eligible
+205,Anil Mathew 15,38,186498,7,Unemployed,Secondary,No,Eligible
+206,Bindu Varghese 86,35,10000,1,Self-Employed,Undergraduate,Yes,Eligible
+207,Ravi Kumar 27,35,21399,4,Self-Employed,Secondary,No,Eligible
+208,Harish Nair 16,16,217832,8,Full-Time,Primary,No,Eligible
+209,Vinod Rao 69,61,10000,4,Part-Time,No Education,No,Eligible
+210,Arjun Nair 56,17,35063,8,Unemployed,Secondary,No,Eligible
+211,Thomas Chacko 52,61,159139,7,Part-Time,No Education,No,Eligible
+212,Priya Sharma 42,26,235463,8,Part-Time,No Education,No,Eligible
+213,Rajesh Patel 32,43,211088,7,Unemployed,Undergraduate,No,Eligible
+214,Geeta Sharma 29,37,50789,3,Unemployed,Postgraduate,Yes,Eligible
+215,Bindu Varghese 66,28,249083,6,Part-Time,Primary,No,Eligible
+216,Rajesh Patel 19,32,54164,4,Self-Employed,Postgraduate,No,Eligible
+217,Suresh Menon 23,65,78726,8,Full-Time,Postgraduate,No,Eligible
+218,Thomas Chacko 83,56,274471,6,Part-Time,Primary,No,Eligible
+219,Suresh Menon 61,44,209754,5,Part-Time,Postgraduate,Yes,Eligible
+220,Prakash Kumar 65,20,378391,5,Full-Time,Undergraduate,Yes,Not Eligible
+221,Meena Pillai 48,69,214362,5,Unemployed,No Education,No,Eligible
+222,Radha Iyer 75,51,168008,1,Full-Time,Postgraduate,No,Not Eligible
+223,Harish Nair 78,46,19671,9,Self-Employed,No Education,No,Eligible
+224,Rajesh Patel 44,61,91683,2,Self-Employed,No Education,No,Eligible
+225,Sunil Singh 57,49,61632,9,Self-Employed,Secondary,No,Eligible
+226,Sanjay Mishra 50,42,55940,6,Unemployed,Secondary,Yes,Eligible
+227,Geeta Sharma 13,51,722461,7,Part-Time,Secondary,No,Eligible
+228,Geeta Sharma 11,53,99877,3,Part-Time,Secondary,No,Eligible
+229,Vijay Singh 77,61,445211,2,Part-Time,Postgraduate,No,Not Eligible
+230,Geeta Sharma 17,58,199466,9,Unemployed,Undergraduate,No,Eligible
+231,Priya Sharma 47,35,316765,3,Self-Employed,Secondary,No,Not Eligible
+232,Arun Verma 29,24,139687,3,Unemployed,Secondary,Yes,Eligible
+233,Anil Mathew 99,50,172031,9,Unemployed,Secondary,No,Eligible
+234,Jose Alias 49,25,135658,3,Self-Employed,Postgraduate,No,Not Eligible
+235,Sunil Singh 6,42,43442,6,Self-Employed,Undergraduate,No,Eligible
+236,Sunil Singh 30,50,256352,4,Part-Time,Undergraduate,No,Not Eligible
+237,Sindhu Pillai 87,52,65915,8,Full-Time,Secondary,No,Eligible
+238,Anil Mathew 68,42,10000,3,Self-Employed,Postgraduate,No,Not Eligible
+239,Manoj Tiwari 7,57,207393,8,Part-Time,Postgraduate,Yes,Eligible
+240,Bindu Varghese 16,34,38986,2,Self-Employed,Secondary,No,Eligible
+241,Anil Mathew 19,69,564216,7,Unemployed,Primary,No,Eligible
+242,Prakash Kumar 4,42,615512,1,Full-Time,Postgraduate,No,Not Eligible
+243,Nalini Krishnan 50,21,492701,6,Self-Employed,No Education,No,Eligible
+244,Rajesh Patel 92,57,92457,6,Self-Employed,Primary,Yes,Eligible
+245,Sanjay Mishra 61,60,10000,3,Full-Time,Undergraduate,Yes,Eligible
+246,Anitha Das 3,32,527104,4,Self-Employed,Postgraduate,No,Not Eligible
+247,Kavitha Reddy 37,31,111787,5,Unemployed,No Education,No,Eligible
+248,Ramesh Patel 82,66,680168,8,Unemployed,No Education,No,Eligible
+249,Jose Alias 69,17,662747,9,Self-Employed,Primary,No,Eligible
+250,Latha Reddy 1,55,383477,6,Self-Employed,Postgraduate,No,Not Eligible
+251,Sunita Rao 86,58,69755,2,Part-Time,No Education,Yes,Eligible
+252,Vinod Rao 61,18,97258,7,Part-Time,Secondary,Yes,Eligible
+253,Prakash Kumar 9,38,380945,4,Unemployed,Postgraduate,No,Not Eligible
+254,Vijay Singh 6,38,76229,9,Part-Time,Primary,No,Eligible
+255,Biju Joseph 81,27,37143,3,Unemployed,Undergraduate,Yes,Eligible
+256,Sanjay Mishra 26,18,162747,4,Unemployed,Secondary,No,Eligible
+257,Anil Mathew 51,68,550258,9,Full-Time,Secondary,Yes,Eligible
+258,Arun Verma 37,38,238165,1,Part-Time,Secondary,Yes,Eligible
+259,Sindhu Pillai 56,41,168822,8,Full-Time,Secondary,No,Eligible
+260,Saritha Thomas 89,47,20445,6,Part-Time,No Education,No,Eligible
+261,Anitha Das 56,54,190906,3,Part-Time,Secondary,Yes,Eligible
+262,Anitha Das 42,58,800000,5,Part-Time,Undergraduate,No,Not Eligible
+263,Deepak Joshi 89,44,30184,6,Full-Time,No Education,No,Eligible
+264,Anu Baby 56,33,146099,1,Unemployed,Undergraduate,No,Eligible
+265,Anil Mathew 96,59,419721,3,Unemployed,Primary,No,Eligible
+266,Arjun Nair 17,20,270006,4,Part-Time,Secondary,No,Eligible
+267,Thomas Chacko 5,54,238814,3,Full-Time,Secondary,No,Not Eligible
+268,Sunil Singh 98,20,242457,3,Part-Time,Undergraduate,No,Not Eligible
+269,Rekha Nambiar 32,23,89098,1,Self-Employed,Undergraduate,No,Not Eligible
+270,Sheeba Antony 16,32,69512,5,Full-Time,Primary,No,Eligible
+271,Saritha Thomas 26,23,331474,3,Unemployed,Undergraduate,No,Not Eligible
+272,Sunil Singh 12,67,332265,6,Part-Time,No Education,No,Eligible
+273,Divya Menon 21,61,403590,3,Part-Time,Postgraduate,No,Not Eligible
+274,Kavitha Reddy 26,66,488923,3,Self-Employed,Undergraduate,Yes,Not Eligible
+275,Sindhu Pillai 71,52,143218,6,Full-Time,Postgraduate,No,Not Eligible
+276,Anu Baby 12,20,139236,5,Full-Time,Undergraduate,No,Not Eligible
+277,Ramesh Patel 74,20,320189,3,Part-Time,No Education,No,Eligible
+278,Radha Iyer 88,49,209943,6,Self-Employed,Postgraduate,No,Not Eligible
+279,Vijay Singh 56,48,242110,1,Unemployed,Postgraduate,No,Not Eligible
+280,Divya Menon 22,26,317723,6,Self-Employed,Secondary,No,Not Eligible
+281,Anitha Das 33,28,441464,9,Part-Time,Primary,No,Eligible
+282,Anu Baby 69,21,82496,9,Self-Employed,Postgraduate,No,Eligible
+283,Deepak Joshi 85,55,94187,6,Unemployed,No Education,Yes,Eligible
+284,Arjun Nair 83,65,19739,5,Self-Employed,Postgraduate,No,Eligible
+285,Anu Baby 82,17,172682,8,Part-Time,Secondary,No,Eligible
+286,Nalini Krishnan 88,41,10000,5,Full-Time,No Education,Yes,Eligible
+287,Deepak Joshi 57,42,125321,8,Full-Time,Primary,No,Eligible
+288,Jose Alias 19,36,156458,6,Part-Time,Undergraduate,No,Eligible
+289,Sindhu Pillai 66,51,67526,2,Part-Time,Primary,No,Eligible
+290,Kavitha Reddy 35,44,178726,4,Self-Employed,No Education,Yes,Eligible
+291,Sanjay Mishra 50,55,10000,7,Self-Employed,Primary,No,Eligible
+292,Thomas Chacko 93,36,10000,4,Self-Employed,Undergraduate,No,Eligible
+293,Saritha Thomas 40,47,345870,1,Unemployed,Undergraduate,No,Not Eligible
+294,Nalini Krishnan 28,53,89317,6,Unemployed,No Education,No,Eligible
+295,Saritha Thomas 77,69,27177,8,Part-Time,Postgraduate,Yes,Eligible
+296,Rajesh Patel 56,24,147730,5,Part-Time,Undergraduate,No,Eligible
+297,Arjun Nair 52,19,293929,9,Self-Employed,Secondary,No,Eligible
+298,Suresh Menon 50,48,48623,8,Part-Time,Postgraduate,Yes,Eligible
+299,Vijay Singh 13,41,195043,6,Part-Time,Postgraduate,No,Eligible
+300,Lakshmi Iyer 26,54,17842,9,Full-Time,Postgraduate,Yes,Eligible

@@ -1,0 +1,32 @@
+{
+  "model_name": "Random Forest",
+  "feature_columns": [
+    "Age",
+    "Family Income",
+    "Family Members",
+    "Employment Status",
+    "Education Level",
+    "Disability Status"
+  ],
+  "employment_map": {
+    "Unemployed": 0,
+    "Part-Time": 1,
+    "Self-Employed": 2,
+    "Full-Time": 3
+  },
+  "education_map": {
+    "No Education": 0,
+    "Primary": 1,
+    "Secondary": 2,
+    "Undergraduate": 3,
+    "Postgraduate": 4
+  },
+  "disability_map": {
+    "No": 0,
+    "Yes": 1
+  },
+  "eligibility_reverse": {
+    "0": "Eligible",
+    "1": "Not Eligible"
+  }
+}
